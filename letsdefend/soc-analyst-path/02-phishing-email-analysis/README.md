@@ -70,12 +70,11 @@ Running the suspicious link or file in a **safe, isolated sandbox** to watch wha
 5. **Decide:** malicious or safe, and document why
 6. **Respond:** if anyone clicked or opened it, isolate the host and reset credentials; block the IOCs; remove the email from all mailboxes
 
-## Practice alert in the course
-- SOC141 - Phishing URL Detected: _(add your own reflection on how you approached it. I'm not posting the answers, to respect the platform's rules.)_
-
 ---
 
-## My own takeaways
+## Course reflections
+
+### Takeaways
 - The **From** field is easy to fake. The header's authentication results (SPF, DKIM, DMARC) and the `Received` chain tell the real story.
 - Read `Received` lines **bottom to top** to follow the email's actual path.
 - Static analysis first, dynamic analysis second. I never run suspicious files on my own machine.
@@ -84,8 +83,10 @@ Running the suspicious link or file in a **safe, isolated sandbox** to watch wha
 - Look for other recipients. One phishing email is usually part of a campaign.
 - Document each step, so the decision is clear to the next analyst.
 
-**Quiz score:** _(add yours)_
-**What confused me / what I want to revisit:** _(add yours, for example reading Received chains)_
+### Practice alerts
+- 86 - SOC141 - Phishing URL Detected
+
+_Solutions are intentionally not posted, per platform rules._
 
 ## Related notes
-- [SOC Fundamentals](01-soc-fundamentals.md)
+- [SOC Fundamentals](../01-soc-fundamentals/README.md)

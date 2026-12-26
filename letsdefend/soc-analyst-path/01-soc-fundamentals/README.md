@@ -68,7 +68,9 @@ Typical pitfalls to avoid (compare with your course notes):
 
 ---
 
-## My own takeaways
+## Course reflections
+
+### Takeaways
 - A SOC is people, process, and technology. Tools alone don't protect anyone, and analysts follow a process.
 - The SIEM raises the alert, but I'm the one who decides if it's a true or false positive. Context decides it.
 - A **false negative** (a real attack with no alert) is the scariest outcome, which is why detection tuning matters.
@@ -77,9 +79,6 @@ Typical pitfalls to avoid (compare with your course notes):
 - Always document my reasoning, because the next analyst (or I, later) has to understand why I closed or escalated.
 - Don't trust one data point. Verify with a second source before deciding.
 
-**Quiz score:** _(add yours)_
-**What confused me / what I want to revisit:** _(add yours)_
-
 ## Related notes
-- [Phishing Email Analysis](02-phishing-email-analysis.md)
-- [Windows Fundamentals](../career-switch-path/02-windows-fundamentals.md)
+- [Phishing Email Analysis](../02-phishing-email-analysis/README.md)
+- [Windows Fundamentals](../../career-switch-path/02-windows-fundamentals/README.md)

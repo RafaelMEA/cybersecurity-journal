@@ -149,7 +149,9 @@ The older `wmic` command does similar things but is deprecated.
 ## Persistence cheat sheet (connects topics 8-10 and 13)
 Where attackers hide to survive a reboot: **Services**, **Scheduled Tasks**, **Registry Run keys**, and **WMI event subscriptions**. Remember these four; you will see them again, and Event Logs (topic 12) is where you find the evidence.
 
-## My own takeaways
+## Course reflections
+
+### Takeaways
 - To spot something abnormal, I first have to know what normal looks like: the real system processes, their usual parents, and the folders they run from.
 - Suspicious signs I can check quickly: misspelled process names (`svch0st.exe`), the wrong parent process, an odd file path (`Temp`, `AppData`, `Downloads`), or duplicates of a process that should run once.
 - Attackers survive a reboot using a handful of places: **services, scheduled tasks, registry Run keys, and WMI event subscriptions**. Those are the first places I check for persistence.
@@ -158,8 +160,5 @@ Where attackers hide to survive a reboot: **Services**, **Scheduled Tasks**, **R
 - WMI, PowerShell, and CMD are built into Windows, so attackers can use them without installing anything. Seeing `WmiPrvSE.exe` launch `cmd.exe` or `powershell.exe` is worth a closer look.
 - `netstat -ano` plus `tasklist` lets me connect a suspicious network connection to the program responsible.
 
-**Quiz score:** _(add yours)_
-**What confused me / what I want to revisit:** _(add yours, for example registry hives or logon types)_
-
 ## Related notes
-- [Network Fundamentals](01-network-fundamentals.md)
+- [Network Fundamentals](../01-network-fundamentals/README.md)
